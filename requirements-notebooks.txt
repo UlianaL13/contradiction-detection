@@ -1,0 +1,7 @@
+-r requirements.txt
+jupyterlab>=4,<5
+spacy>=3.8,<4
+datasets>=3,<5
+transformers>=4.55,<5
+accelerate>=1,<2
+torch>=2.4,<3
